@@ -1,6 +1,6 @@
 cask "shiftstage-agent" do
-  version "1.4.0"
-  sha256 "57344638988a84f4fc91d8a088c3332676d4a185473b8388d4cf9b0c3a12ac9f"
+  version "1.5.0"
+  sha256 "39b5e808461d806bf2194e0cbf605eee1cdff876fc13ba703ce5b06c4b399465"
 
   url "https://github.com/shiftstage/homebrew-shiftstage/releases/download/v#{version}/ShiftStage-Agent-#{version}.zip"
   name "ShiftStage Agent"
